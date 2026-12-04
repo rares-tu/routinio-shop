@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medien & Urheberrecht – Routinio</title>
+<meta name="description" content="Urheber, Lizenzen und Verwertungsrechte der verwendeten Medien.">
+<meta name="theme-color" content="#F5F4F0">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/interdisplay-600.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+<section id="consent" class="consent" aria-labelledby="consent-title" hidden>
+  <div class="wrap">
+    <div>
+      <h2 id="consent-title" tabindex="-1">Ihre Privatsphäre-Einstellungen</h2>
+      <p><span class="placeholder">[Informationstext zur Einwilligung selbst formulieren, mit Link zur <a href="datenschutz.html">Datenschutzerklärung</a>]</span></p>
+    </div>
+    <div>
+      <fieldset>
+        <legend>Kategorien</legend>
+        <div class="choice"><input type="checkbox" id="consent-necessary" checked disabled><label for="consent-necessary">Notwendig (immer aktiv)</label></div>
+        <div class="choice"><input type="checkbox" id="consent-analytics"><label for="consent-analytics">Statistik (simuliert)</label></div>
+      </fieldset>
+      <div class="btn-row">
+        <button type="button" class="btn btn-ghost btn-small" id="consent-reject">Nur notwendige</button>
+        <button type="button" class="btn btn-ghost btn-small" id="consent-save">Auswahl speichern</button>
+        <button type="button" class="btn btn-ghost btn-small" id="consent-accept">Alle akzeptieren</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="Routinio – zur Startseite" width="190" height="64"></a>
+    <nav class="main-nav" aria-label="Hauptnavigation">
+      <ul>
+<li><a href="index.html">Start</a></li>
+<li><a href="shop.html">Preise</a></li>
+<li><a href="ueber-uns.html">Über uns</a></li>
+<li><a href="kontakt.html">Kontakt</a></li>
+<li><a href="warenkorb.html" data-cart-link>Warenkorb<span class="cart-count" data-cart-count aria-hidden="true">0</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inhalt" tabindex="-1">
+
+<div class="wrap page-hero"><span class="label">Urheberrecht</span><h1>Medien &amp; Rechte</h1></div>
+<div class="wrap" style="padding-bottom:clamp(4rem,8vw,7rem)">
+  <div class="todo"><p><strong>Selbst ausfüllen:</strong> Einleitung: Welche Rechte braucht ihr, um Medien auf einer Website zu verwenden?</p></div>
+  <h2 id="nachweis" style="font-size:2rem;margin-top:2.5rem">Nachweis aller Medien</h2>
+  <p class="muted">Die Spalten „Datei“ und „Herkunft“ sind Fakten zur Entstehung. Die rechtliche Einordnung fehlt noch.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-labelledby="med-cap"><table>
+    <caption id="med-cap">Verwendete Medien</caption>
+    <thead><tr><th scope="col">Medium</th><th scope="col">Datei</th><th scope="col">Art</th><th scope="col">Herkunft</th><th scope="col">Urheber:in / Rechteinhaber:in</th><th scope="col">Lizenz / Rechtsgrundlage</th></tr></thead>
+    <tbody>
+<tr><th scope="row">Logo, Wortmarke, Bildmarke</th><td><code>assets/img/logo.svg, logo-hell.svg, wortmarke.svg, wortmarke-hell.svg, bildmarke.svg, bildmarke-512.png, favicon.svg, apple-touch-icon.png</code></td><td>Grafik (SVG/PNG)</td><td>KI-generiert (Claude, Anthropic) per Python-Skript; Schriftzug aus der Schrift Inter Display in Pfade umgewandelt</td><td><span class="placeholder">[selbst]</span></td><td><span class="placeholder">[selbst]</span></td></tr>
+<tr><th scope="row">Deko-Ring</th><td><code>assets/img/ring-deko.svg</code></td><td>Grafik (SVG)</td><td>KI-generiert (Claude), abgeleitet von der Bildmarke</td><td><span class="placeholder">[selbst]</span></td><td><span class="placeholder">[selbst]</span></td></tr>
+<tr><th scope="row">App-Ansichten</th><td><code>assets/img/screen-heute, -statistik, -challenge (.webp, je + -360)</code></td><td>Bilder (Raster)</td><td>KI-generiert (Claude): HTML-Mockups, per Browser-Screenshot gerendert</td><td><span class="placeholder">[selbst]</span></td><td><span class="placeholder">[selbst]</span></td></tr>
+<tr><th scope="row">Logo-Animation</th><td><code>assets/media/logo-animation.mp4, logo-animation-poster.jpg</code></td><td>Video mit Ton</td><td>KI-generiert (Claude): im Browser animiert, per ffmpeg zum Video; enthält Logo und Klangfolge</td><td><span class="placeholder">[selbst]</span></td><td><span class="placeholder">[selbst]</span></td></tr>
+<tr><th scope="row">Untertitel</th><td><code>assets/media/logo-animation.de.vtt</code></td><td>Text</td><td>KI-generiert (Claude)</td><td><span class="placeholder">[selbst]</span></td><td><span class="placeholder">[selbst]</span></td></tr>
+<tr><th scope="row">Klangfolge</th><td><code>assets/media/klangmarke.mp3, .ogg</code></td><td>Klang</td><td>KI-generiert (Claude): synthetisiert per Python, keine Samples</td><td><span class="placeholder">[selbst]</span></td><td><span class="placeholder">[selbst]</span></td></tr>
+<tr><th scope="row">Abhak-Ton</th><td><code>assets/media/check.mp3, .ogg</code></td><td>Soundeffekt</td><td>KI-generiert (Claude): synthetisiert per Python</td><td><span class="placeholder">[selbst]</span></td><td><span class="placeholder">[selbst]</span></td></tr>
+<tr><th scope="row">Schrift Inter / Inter Display</th><td><code>assets/fonts/inter-*.woff, interdisplay-*.woff</code></td><td>Schriftart</td><td>Inter Project Authors; auf lateinische Zeichen reduziert, in WOFF umgewandelt; Lizenztext: assets/fonts/OFL-Inter.txt</td><td><span class="placeholder">[selbst]</span></td><td><span class="placeholder">[selbst]</span></td></tr>
+<tr><th scope="row">Website-Texte</th><td><code>alle Seiten</code></td><td>Text</td><td>Werbe- und Shoptexte KI-generiert (Claude); Rechtstexte: selbst verfasst</td><td><span class="placeholder">[selbst]</span></td><td><span class="placeholder">[selbst]</span></td></tr>
+    </tbody></table></div>
+  <div class="legal-body narrow" style="margin-top:3rem">
+    <h2 id="ki">KI-generierte Inhalte</h2><div class="todo"><p><strong>Selbst ausfüllen:</strong> Sind KI-Ergebnisse urheberrechtlich geschützt? Wer darf sie nutzen? Was heißt das für Logo und Klangfolge?</p></div>
+    <h2 id="schriften">Schriftarten</h2><div class="todo"><p><strong>Selbst ausfüllen:</strong> Was erlaubt die Lizenz der Schriften (Einbetten, Verändern, Weitergeben)?</p></div>
+    <h2 id="texte">Texte</h2><div class="todo"><p><strong>Selbst ausfüllen:</strong> Wer hat die Website-Texte verfasst, und welche Rechte bestehen daran?</p></div>
+    <h2 id="unsere">Nutzung unserer Inhalte / Rechtsverletzung melden</h2><div class="todo"><p><strong>Selbst ausfüllen:</strong> Was dürfen andere mit euren Inhalten machen, und wie meldet man eine Verletzung?</p></div>
+    <p class="muted">Stand: <span class="placeholder">[Datum]</span></p>
+  </div>
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cta">
+      <p class="big">Heute anfangen.<br>Morgen eine Serie.</p>
+      <div class="btn-row"><a class="btn btn-light" href="shop.html">Kostenlos starten</a></div>
+    </div>
+    <div class="footer-grid">
+      <nav aria-label="Shop">
+        <h2>Shop</h2>
+        <ul><li><a href="index.html#funktionen">Funktionen</a></li><li><a href="shop.html">Preise &amp; Pakete</a></li><li><a href="warenkorb.html">Warenkorb</a></li><li><a href="lizenz.html">Lizenzbedingungen</a></li></ul>
+      </nav>
+      <nav aria-label="Rechtliches">
+        <h2>Rechtliches</h2>
+        <ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutzerklärung</a></li><li><a href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li><li><a href="medien.html">Medien &amp; Urheberrecht</a></li><li><button type="button" class="linklike" data-consent-open>Cookie-Einstellungen</button></li></ul>
+      </nav>
+      <div>
+        <h2>Kontakt</h2>
+        <p>Routinio GmbH<br>Beispielgasse 7/3<br>1040 Wien</p>
+        <ul><li><a href="mailto:hallo@routinio.example">hallo@routinio.example</a></li><li><a href="tel:+431000000">+43 1 000 00 00</a></li><li><a href="kontakt.html">Kontaktformular</a></li></ul>
+      </div>
+    </div>
+    <img class="footer-word" src="assets/img/wortmarke-hell.svg" alt="" width="1200" height="270">
+    <div class="footer-bottom">
+      <p>© 2026 Routinio GmbH</p>
+      <p>Fiktives Unternehmen – Übungsprojekt der LVA „Daten- und Informatikrecht“. Alle Bestellprozesse sind simuliert.</p>
+    </div>
+  </div>
+</footer>
+<div id="live" class="visually-hidden" role="status" aria-live="polite"></div>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
